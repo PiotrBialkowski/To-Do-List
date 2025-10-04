@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aplikacja ToDo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Moja Lista Zadań</h1>
+        </header>
+
+        <form id="todoForm">
+            <input 
+                type="text" 
+                id="todoInput" 
+                placeholder="Wpisz nowe zadanie..." 
+                required
+            >
+            <button type="submit">Dodaj</button>
+        </form>
+
+        <div class="filters">
+            <button class="filter-btn active" data-filter="all">Wszystkie</button>
+            <button class="filter-btn" data-filter="active">Aktywne</button>
+            <button class="filter-btn" data-filter="completed">Ukończone</button>
+        </div>
+
+        <ul id="todoList"></ul>
+
+        <div class="footer">
+            <div class="counter">
+                <span id="taskCounter">0 zadań • 0 ukończonych</span>
+            </div>
+            <button id="clearCompleted" class="clear-btn">Usuń ukończone</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
